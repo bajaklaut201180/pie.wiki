@@ -6,11 +6,11 @@ This CMS develop by CodeIgniter based on MVC method, suitable for company profil
 ## How To Use
 ### 1. Import db 
 import db on file deliverpie.sql.zip to our mariaDB (phpmyadmin)
-## 2. Check Controller + Model direcotry
+### 2. Check Controller + Model direcotry
 match a new file with a new table name on controller + model directory, structure are quated with exsisting one
-## 3. Display in front
+### 3. Display in front
 same with above steps, create a new view on View directory
-## 4. Ask me
+### 4. Ask me
 Sent to my email if you are dizzy
 
 👯‍♂️ 👯 
